@@ -1,0 +1,27 @@
+# Flutter related
+smartclean_app/.dart_tool/
+smartclean_app/.flutter-plugins
+smartclean_app/.flutter-plugins-dependencies
+smartclean_app/.pub-cache/
+smartclean_app/.pub/
+smartclean_app/build/
+
+# Android related
+smartclean_app/android/.gradle/
+smartclean_app/android/local.properties
+smartclean_app/android/app/debug/
+smartclean_app/android/app/profile/
+smartclean_app/android/app/release/
+
+# IDE and OS related
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Project specific
+# We keep the releases folder if the user wants versioned APKs
+# smartclean_app/releases/
